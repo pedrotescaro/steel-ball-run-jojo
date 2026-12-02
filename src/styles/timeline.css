@@ -1,0 +1,99 @@
+/* Timeline scene: just the manga panel, sliding from one event to the next. The panel sits on a
+   blurred copy of itself, and the date, title and arrows float over a soft shade at the bottom. */
+.timeline-scene { position: sticky; top: 86px; z-index: 2; align-self: start; }
+.timeline-scene-frame {
+  position: relative; overflow: hidden; isolation: isolate; height: clamp(260px, 34vw, 470px);
+  border-radius: 18px; background: #1c1730; box-shadow: 0 18px 40px rgba(23, 19, 44, .18);
+}
+.timeline-scene-layer { position: absolute; inset: 0; }
+.timeline-scene-backdrop {
+  position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px);
+  object-fit: cover; filter: blur(22px) saturate(1.1) brightness(.6); transform: scale(1.05);
+}
+.timeline-scene-layer .smart-image { position: relative; }
+.timeline-scene-layer .smart-image > [role='img'] { color: #ded7f5; }
+.timeline-scene-count {
+  position: absolute; z-index: 2; top: 12px; left: 12px; padding: 5px 10px; border-radius: 999px;
+  background: rgba(15, 12, 28, .5); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  color: #fff; font: 600 .72rem/1 var(--font-mono); font-variant-numeric: tabular-nums;
+}
+.timeline-scene-count span { color: rgba(255, 255, 255, .6); font-weight: 400; }
+.timeline-scene-overlay {
+  position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px;
+  padding: 48px 16px 16px; background: linear-gradient(to top, rgba(12, 9, 24, .82), rgba(12, 9, 24, .4) 55%, transparent);
+  color: #fff; pointer-events: none;
+}
+.timeline-scene-text { display: grid; gap: 3px; min-width: 0; }
+.timeline-scene-date { color: rgba(255, 255, 255, .7); font: 500 .7rem/1.3 var(--font-mono); letter-spacing: .04em; }
+.timeline-scene-title { font: 650 clamp(1.05rem, 1.8vw, 1.4rem)/1.15 var(--font-serif); letter-spacing: -.01em; text-wrap: balance; }
+.timeline-scene-controls { display: flex; gap: 6px; flex: none; pointer-events: auto; }
+.timeline-scene-controls button {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #fff;
+  background: rgba(255, 255, 255, .14); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  transition: background-color .2s ease, transform .15s ease, opacity .2s ease;
+}
+.timeline-scene-controls button:not(:disabled):hover { background: rgba(255, 255, 255, .26); }
+.timeline-scene-controls button:not(:disabled):active { transform: scale(.92); }
+.timeline-scene-controls button:disabled { opacity: .35; cursor: default; }
+.timeline-scene :focus-visible { outline-color: var(--color-sky); }
+.timeline-readbar { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255, 255, 255, .12); }
+.timeline-readbar > span { display: block; height: 100%; background: var(--color-sky); transform-origin: left; }
+.timeline-scene-locked { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px; color: rgba(255, 255, 255, .75); font-size: .82rem; }
+.timeline-scene-credit {
+  display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; padding-left: 4px;
+  color: var(--archive-muted); font-size: .7rem; opacity: .75; transition: opacity .2s, color .2s;
+}
+.timeline-scene-credit:hover { opacity: 1; color: var(--color-berry); }
+
+@media (max-width: 720px) {
+  .timeline-scene { top: 72px; }
+  .timeline-scene-frame { height: clamp(190px, 30vh, 250px); border-radius: 14px; }
+  .timeline-scene-overlay { padding: 36px 12px 12px; }
+  .timeline-scene-controls button { width: 32px; height: 32px; }
+  .timeline-scene-credit { display: none; }
+}
+@media (max-height: 460px) { .timeline-scene { position: relative; top: auto; } }
+
+/* Home "De costa a costa": a night card where the route draws itself across the map. */
+.route-feature {
+  isolation: isolate; position: relative; display: flex; flex-direction: column; justify-content: space-between;
+  min-height: 460px; padding: clamp(24px, 3.2vw, 36px); overflow: hidden; border-radius: 22px; color: #f6f1ff;
+  background: radial-gradient(120% 90% at 85% 10%, #3a2e66 0%, #231c3f 45%, #17132c 100%);
+  box-shadow: 0 24px 60px rgba(23, 19, 44, .22); transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s;
+}
+.route-feature:hover { transform: translateY(-3px); box-shadow: 0 30px 70px rgba(23, 19, 44, .3); }
+.route-feature:focus-visible { outline: 2px solid var(--color-sky); outline-offset: 4px; }
+.route-map { display: block; flex: 1; width: calc(100% + 24px); min-height: 190px; max-height: 300px; margin: 14px -12px 18px; overflow: visible; }
+.route-land { opacity: .2; filter: brightness(2.4) saturate(0); }
+.route-guide { fill: none; stroke: rgba(255, 255, 255, .16); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
+.route-line { fill: none; stroke: var(--color-sky); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.route-glow { fill: none; stroke: var(--color-sky); stroke-width: 10; opacity: .45; stroke-linecap: round; stroke-linejoin: round; }
+.route-stop { fill: #17132c; stroke: var(--color-sky); stroke-width: 2.4; }
+.route-end { fill: #ff8fc0; stroke: #17132c; stroke-width: 3; }
+.route-pulse { fill: none; stroke: #ff8fc0; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: route-pulse 2.2s ease-out infinite 2.4s; opacity: 0; }
+@keyframes route-pulse { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
+.route-city { fill: rgba(246, 241, 255, .75); font: 600 19px var(--font-mono); letter-spacing: .06em; paint-order: stroke; stroke: #1c1733; stroke-width: 5px; text-transform: uppercase; }
+
+.route-copy { max-width: 26ch; }
+.route-eyebrow { color: var(--color-sky); font: 600 .72rem/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; }
+.route-copy h2 { margin-top: 14px; font: 700 clamp(2.4rem, 4.6vw, 4.2rem)/.98 var(--font-serif); letter-spacing: -.035em; }
+.route-lead { margin-top: 12px; color: #cfc6e8; font-size: .92rem; line-height: 1.55; }
+
+.route-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.route-stats { display: flex; gap: clamp(16px, 2.6vw, 30px); }
+.route-stats dt { color: #a9a1c2; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
+.route-stats dd { margin-top: 4px; font: 700 clamp(1.25rem, 2.2vw, 1.6rem)/1 var(--font-serif); font-variant-numeric: tabular-nums; }
+.route-cta {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px 10px 18px; border-radius: 999px;
+  background: var(--color-sky); color: #17132c; font-size: .84rem; font-weight: 700; transition: background-color .2s, gap .25s;
+}
+.route-feature:hover .route-cta { background: #fff; gap: 12px; }
+
+@media (max-width: 650px) {
+  .route-feature { min-height: 420px; border-radius: 18px; }
+  .route-map { min-height: 160px; }
+  .route-city { font-size: 20px; }
+  .route-foot { flex-direction: column; align-items: stretch; }
+  .route-cta { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .route-feature, .route-feature:hover { transform: none; } }

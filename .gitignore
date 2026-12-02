@@ -1,0 +1,13 @@
+node_modules
+dist
+scripts/.cache
+.claude/
+.vercel/
+.env
+.env.*
+!.env.example
+scratch-content.json
+scratch-content.tsv
+scratch-untranslated.txt
+*.log
+*.tsbuildinfo

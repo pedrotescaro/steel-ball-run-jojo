@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="48x48" href="%BASE_URL%favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="preload" as="image" href="%BASE_URL%images/steel-ball-run-logo.png" />
+    <style>
+      #boot {
+        position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+        background: rgba(13, 30, 54, .86);
+        -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+        transition: opacity .6s cubic-bezier(.22,1,.36,1), visibility 0s .6s;
+      }
+      #boot.is-done { opacity: 0; visibility: hidden; }
+      #boot img {
+        width: min(420px, 74vw); height: auto;
+        filter: drop-shadow(0 10px 28px rgba(5, 12, 26, .5));
+        animation: boot-in .8s cubic-bezier(.22,1,.36,1) both;
+        transition: transform .6s cubic-bezier(.22,1,.36,1);
+      }
+      #boot.is-done img { transform: scale(1.04); }
+      @keyframes boot-in { from { opacity: 0; transform: scale(.94); } }
+      @media (prefers-reduced-motion: reduce) { #boot img { animation: none; } }
+    </style>
+    <title>Steel Ball Run Archives — Every rider has a story</title>
+    <meta name="description" content="Enciclopédia de personagens, Stands, etapas e técnicas do Spin de JoJo's Bizarre Adventure Parte 7: Steel Ball Run." />
+    <meta name="theme-color" content="#17132c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Steel Ball Run Archives" />
+    <meta property="og:title" content="Steel Ball Run Archives — Every rider has a story" />
+    <meta property="og:description" content="Personagens, Stands, mapa da corrida, linha do tempo e quiz de Steel Ball Run, a Parte 7 de JoJo's Bizarre Adventure." />
+    <meta property="og:url" content="%BASE_URL%" />
+    <meta property="og:image" content="%BASE_URL%og/cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo de Steel Ball Run sobre a cena da corrida a cavalo." />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Steel Ball Run Archives — Every rider has a story" />
+    <meta name="twitter:description" content="Personagens, Stands, mapa da corrida, linha do tempo e quiz de Steel Ball Run, a Parte 7 de JoJo's Bizarre Adventure." />
+    <meta name="twitter:image" content="%BASE_URL%og/cover.jpg" />
+  </head>
+  <body>
+    <div id="boot" role="status" aria-label="Carregando Steel Ball Run Archives">
+      <img src="%BASE_URL%images/steel-ball-run-logo.png" alt="Steel Ball Run — JoJo's Bizarre Adventure" width="676" height="396" />
+    </div>
+    <script>
+      (function () {
+        // Keep the logo up for at least ~3.5s so the soundtrack plays with it, then fade out once the page has loaded.
+        var boot = document.getElementById('boot');
+        var minTime = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1200 : 3500;
+        var start = Date.now(), finished = false;
+        function finish() {
+          if (finished) return; finished = true;
+          setTimeout(function () {
+            boot.classList.add('is-done');
+            setTimeout(function () { boot.remove(); }, 700);
+          }, Math.max(0, minTime - (Date.now() - start)));
+        }
+        if (document.readyState === 'complete') finish(); else window.addEventListener('load', finish);
+        setTimeout(finish, 8000);
+      })();
+    </script>
+    <div id="root"></div>
+    <noscript>Steel Ball Run Archives precisa de JavaScript para funcionar.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

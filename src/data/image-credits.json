@@ -1,0 +1,602 @@
+[
+  {
+    "file": "images/characters/adam-pendleton.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b3/latest/20240510183132/Adam_Pendleton_Infobox_Manga.png/600px-Adam_Pendleton_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/andre-boomboom.webp",
+    "source": "https://static.jojowiki.com/images/thumb/f/f8/latest/20240416005721/Andr%C3%A9_Boom_Boom_Infobox_Manga.png/600px-Andr%C3%A9_Boom_Boom_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/axl-ro.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/bd/latest/20261118181507/Axl_RO_Infobox_Manga.png/600px-Axl_RO_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/baba-yaga.webp",
+    "source": "https://static.jojowiki.com/images/c/cd/latest/20261114001950/Baba_Yaga_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/benjamin-boomboom.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a5/latest/20240415232729/Benjamin_Boom_Boom_Infobox_Manga.png/600px-Benjamin_Boom_Boom_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/blackmore.webp",
+    "source": "https://static.jojowiki.com/images/thumb/0/01/latest/20240521132537/Blackmore_Infobox_Manga.png/600px-Blackmore_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/boomboom-family.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a0/latest/20251213171829/Boomboom_Family_Infobox.png/600px-Boomboom_Family_Infobox.png"
+  },
+  {
+    "file": "images/characters/d-i-s-c-o.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/ba/latest/20260204033445/Disco_Infobox_Manga.png/600px-Disco_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/danny.webp",
+    "source": "https://static.jojowiki.com/images/d/df/latest/20260110034841/Danny_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/dario.webp",
+    "source": "https://static.jojowiki.com/images/8/83/latest/20241010001305/Dario_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/diego-brando.webp",
+    "source": "https://static.jojowiki.com/images/4/4b/latest/20200913222640/Diego_Brando_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/diego-s-mother.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/83/latest/20251211100632/Diego%27s_Mother_Infobox_Manga.png/600px-Diego%27s_Mother_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/dot-han.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a5/latest/20261105160752/Dot_Han_Infobox_Manga.png/600px-Dot_Han_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/eleven-men.webp",
+    "source": "https://static.jojowiki.com/images/thumb/0/0b/latest/20261121152036/Eleven_Men_Infobox_Manga.PNG/600px-Eleven_Men_Infobox_Manga.PNG"
+  },
+  {
+    "file": "images/characters/dr-ferdinand.webp",
+    "source": "https://static.jojowiki.com/images/thumb/2/21/latest/20261114092707/Dr_Ferdinand_Infobox_Manga.png/600px-Dr_Ferdinand_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/fritz-von-stroheim.webp",
+    "source": "https://static.jojowiki.com/images/thumb/4/44/latest/20250410154624/Fritz_von_Stroheim_Infobox_Manga.png/600px-Fritz_von_Stroheim_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/funny-valentine.webp",
+    "source": "https://static.jojowiki.com/images/thumb/6/6b/latest/20260218123844/Valentine_Normal_Infobox_Manga.png/600px-Valentine_Normal_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/gaucho.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/59/latest/20250428065222/Gaucho_Infobox_Manga.png/600px-Gaucho_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/george-joestar-ii.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/17/latest/20240326174702/George_II_SBR_Infobox_Manga.png/600px-George_II_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/ghost-rider-in-the-sky.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/5d/latest/20260413215020/Ghost_Rider_in_the_Sky_Infobox_Manga.png/600px-Ghost_Rider_in_the_Sky_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/gregorio-zeppeli.webp",
+    "source": "https://static.jojowiki.com/images/thumb/e/e2/latest/20251009030311/Gregorio_Zeppeli_Infobox_Manga.png/600px-Gregorio_Zeppeli_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/gyro-zeppeli.webp",
+    "source": "https://static.jojowiki.com/images/thumb/7/76/latest/20200816174510/Gyro_Zeppeli_Infobox_Manga.png/600px-Gyro_Zeppeli_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/gyro-s-mother.webp",
+    "source": "https://static.jojowiki.com/images/0/0d/latest/20250409150744/Gyro%27s_mom.png"
+  },
+  {
+    "file": "images/characters/hot-pants.webp",
+    "source": "https://static.jojowiki.com/images/thumb/6/61/latest/20250421191232/Hot_Pants_Infobox_Manga.png/600px-Hot_Pants_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/jesus-christ.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a6/latest/20260220090236/Jesus_Infobox_Manga.PNG/600px-Jesus_Infobox_Manga.PNG"
+  },
+  {
+    "file": "images/characters/johnny-joestar.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b7/latest/20230129074253/Johnny_Joestar_Infobox_Manga.png/600px-Johnny_Joestar_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/joseph-of-arimathea.webp",
+    "source": "https://static.jojowiki.com/images/thumb/d/d9/latest/20260220084151/Joseph_of_Arimathea_Infobox.png/600px-Joseph_of_Arimathea_Infobox.png"
+  },
+  {
+    "file": "images/characters/l-a-boomboom.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/51/latest/20241119050426/L.A._Infobox_Manga.png/600px-L.A._Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/lucy-steel.webp",
+    "source": "https://static.jojowiki.com/images/thumb/c/cf/latest/20260204033150/Lucy_Steel_Infobox_Manga.png/600px-Lucy_Steel_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/luke-and-bishop.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/1e/latest/20250926192003/Luke_and_Bishop_Infobox_Manga.png/600px-Luke_and_Bishop_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/magent-magent.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b3/latest/20261121233343/Magent_Magent_Infobox_Manga.png/600px-Magent_Magent_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/marco.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/89/latest/20240410145304/Marco_SBR_Infobox_Manga.png/600px-Marco_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/mike-o.webp",
+    "source": "https://static.jojowiki.com/images/thumb/e/e8/latest/20260204033320/Mike_O._Infobox_Manga.png/600px-Mike_O._Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/mountain-tim.webp",
+    "source": "https://static.jojowiki.com/images/thumb/9/95/latest/20260209052157/Mountain_Tim_Infobox_Manga.png/600px-Mountain_Tim_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/mrs-robinson.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/1d/latest/20250429154650/Mrs_Robinson_Infobox_Manga.png/600px-Mrs_Robinson_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/nicholas-joestar.webp",
+    "source": "https://static.jojowiki.com/images/0/0c/latest/20240320232342/Nicholas_Joestar_Infobox_Manga.PNG"
+  },
+  {
+    "file": "images/characters/norisuke-higashikata-i.webp",
+    "source": "https://static.jojowiki.com/images/3/35/latest/20240326181924/Norisuke_Higashikata_I_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/oyecomova.webp",
+    "source": "https://static.jojowiki.com/images/thumb/7/75/latest/20251211083749/Oyecomova_Infobox_Manga.png/600px-Oyecomova_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/parallel-world-diego.webp",
+    "source": "https://static.jojowiki.com/images/thumb/7/74/latest/20240521133606/Diego_AU_Infobox_Manga.png/600px-Diego_AU_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/pocoloco.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/81/latest/20260406083455/Pocoloco_Infobox_Manga.png/600px-Pocoloco_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/pork-pie-hat-kid.webp",
+    "source": "https://static.jojowiki.com/images/thumb/c/cb/latest/20240505074526/Pork_Pie_Hat_Kid_Infobox_Manga.png/600px-Pork_Pie_Hat_Kid_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/race-admission-fee-thief.webp",
+    "source": "https://static.jojowiki.com/images/thumb/3/39/latest/20251222023012/Race_Admission_Fee_Thief_Infobox_Manga.png/600px-Race_Admission_Fee_Thief_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/rina-higashikata.webp",
+    "source": "https://static.jojowiki.com/images/thumb/4/46/latest/20250227161600/Rina_Higashikata_Infobox_Manga.png/600px-Rina_Higashikata_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/ringo-roadagain.webp",
+    "source": "https://static.jojowiki.com/images/thumb/f/fc/latest/20260216030446/Ringo_Roadagain_Infobox_Manga.png/600px-Ringo_Roadagain_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/sandman.webp",
+    "source": "https://static.jojowiki.com/images/thumb/4/4f/latest/20251223070316/Sandman_Infobox_Manga.png/600px-Sandman_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/scarlet-valentine.webp",
+    "source": "https://static.jojowiki.com/images/thumb/3/33/latest/20241118135214/Scarlet_Valentine_Infobox_Manga.png/600px-Scarlet_Valentine_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/she-who-dances-with-the-leaves.webp",
+    "source": "https://static.jojowiki.com/images/thumb/d/d2/latest/20261122024227/Sandman%27s_Sister_Infobox_Manga.png/600px-Sandman%27s_Sister_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/sheriff-derek.webp",
+    "source": "https://static.jojowiki.com/images/2/27/latest/20260412074757/Sheriff_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/silver-bullet.webp",
+    "source": "https://static.jojowiki.com/images/thumb/c/cf/latest/20250429012041/Silver_Bullet_Infobox_Manga.png/600px-Silver_Bullet_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/sloop-john-b.webp",
+    "source": "https://static.jojowiki.com/images/thumb/4/4c/latest/20250409140906/Sloop_John_B_Infobox_Manga.png/600px-Sloop_John_B_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/slow-dancer.webp",
+    "source": "https://static.jojowiki.com/images/thumb/0/0c/latest/20250428071756/Slow_Dancer_Infobox_Manga.png/600px-Slow_Dancer_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/steel-ball-run-staff.webp",
+    "source": "https://static.jojowiki.com/images/thumb/e/e8/latest/20261117044714/SBR_Race_Staff_Infobox_Manga.png/600px-SBR_Race_Staff_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/steven-steel.webp",
+    "source": "https://static.jojowiki.com/images/thumb/9/9d/latest/20260330171142/Steven_Steel_Infobox_Manga.png/600px-Steven_Steel_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/steven-steel-s-secretary.webp",
+    "source": "https://static.jojowiki.com/images/5/58/latest/20260220085908/Steven_Steel%27s_Secretary_Infobox_Manga.jpg"
+  },
+  {
+    "file": "images/characters/sugar-mountain.webp",
+    "source": "https://static.jojowiki.com/images/a/a9/latest/20211002204602/Sugar_Mountain_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/urmd-avdul.webp",
+    "source": "https://static.jojowiki.com/images/thumb/3/3e/latest/20251211071901/Urmd_Avdul_Infobox_Manga.png/600px-Urmd_Avdul_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/captain-valentine.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/58/latest/20250430174528/Captain_Valentine_Infobox_Manga.png/600px-Captain_Valentine_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/valkyrie.webp",
+    "source": "https://static.jojowiki.com/images/thumb/4/4f/latest/20250429064703/Valkyrie_Infobox_Manga.png/600px-Valkyrie_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/wekapipo.webp",
+    "source": "https://static.jojowiki.com/images/e/e6/latest/20210916071230/Wekapipo_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/wekapipo-s-brother-in-law.webp",
+    "source": "https://static.jojowiki.com/images/d/d0/latest/20260405174449/Wekapipo%27s_BrotherinLaw_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/wekapipo-s-sister.webp",
+    "source": "https://static.jojowiki.com/images/4/45/latest/20191015214840/Wekapipo%27s_Sister.png"
+  },
+  {
+    "file": "images/stands/20th-century-boy.webp",
+    "source": "https://static.jojowiki.com/images/e/ef/latest/20220430064418/20th_Century_BOY_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/ball-breaker.webp",
+    "source": "https://static.jojowiki.com/images/e/ee/latest/20210109000447/Ball_Breaker_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/boku-no-rhythm-wo-kiitekure.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b4/latest/20261123064539/Boku_no_Rhythm_wo_Kiitekure_Infobox_Manga.png/600px-Boku_no_Rhythm_wo_Kiitekure_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/catch-the-rainbow.webp",
+    "source": "https://static.jojowiki.com/images/6/66/latest/20250507190515/Catch_the_Rainbow_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/chocolate-disco.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/15/latest/20240403150044/Chocolate_Disco_Infobox_Manga.png/600px-Chocolate_Disco_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/civil-war.webp",
+    "source": "https://static.jojowiki.com/images/2/2c/latest/20261119103005/Civil_War_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/cream-starter.webp",
+    "source": "https://static.jojowiki.com/images/thumb/7/7b/latest/20240204003114/Cream_Starter_Infobox_Manga.png/600px-Cream_Starter_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/d4c-love-train.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/19/latest/20250601021013/D4C_Love_Train_Infobox_Manga.JPG/600px-D4C_Love_Train_Infobox_Manga.JPG"
+  },
+  {
+    "file": "images/stands/dirty-deeds-done-dirt-cheap.webp",
+    "source": "https://static.jojowiki.com/images/thumb/0/01/latest/20250601031840/D4C_Infobox_Manga.png/600px-D4C_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/guardian-of-the-eyes.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/53/latest/20261124070007/Guardian_of_the_Eyes_Infobox_Manga.png/600px-Guardian_of_the_Eyes_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/hey-ya.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/ac/latest/20250429202656/Hey_Ya%21_Infobox_Manga.png/600px-Hey_Ya%21_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/in-a-silent-way.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a1/latest/20251221060957/In_a_Silent_Way_Infobox_Manga.png/600px-In_a_Silent_Way_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/mandom.webp",
+    "source": "https://static.jojowiki.com/images/thumb/a/a7/latest/20260204034530/Mandom_Infobox_Manga.png/600px-Mandom_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/oh-lonesome-me.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b0/latest/20260926152915/Oh%21_Lonesome_Me_Infobox_Manga.png/600px-Oh%21_Lonesome_Me_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/scan.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b7/latest/20261117113834/Scan_Infobox_Manga.png/600px-Scan_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/scary-monsters.webp",
+    "source": "https://static.jojowiki.com/images/thumb/1/14/latest/20241023050843/Scary_Monsters_Infobox_Manga.png/600px-Scary_Monsters_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/sugar-mountain.webp",
+    "source": "https://static.jojowiki.com/images/thumb/f/f7/latest/20261121134838/Sugar_Mountain_Stand_Infobox_Manga.png/600px-Sugar_Mountain_Stand_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tatoo-you.webp",
+    "source": "https://static.jojowiki.com/images/thumb/0/0d/latest/20261121145655/TATOO_YOU%21_Infobox_Manga.png/600px-TATOO_YOU%21_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/ticket-to-ride.webp",
+    "source": "https://static.jojowiki.com/images/e/e7/latest/20240203231516/Ticket_to_Ride_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tomb-of-the-boom-1-2-3.webp",
+    "source": "https://static.jojowiki.com/images/1/1d/latest/20210203201444/Tomb_of_the_Boom_1_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tubular-bells.webp",
+    "source": "https://static.jojowiki.com/images/4/4f/latest/20210310152725/Tubular_Bells_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tusk.webp",
+    "source": "https://static.jojowiki.com/images/thumb/c/ce/latest/20210323194311/Tusk_ACT1_SBR_Infobox_Manga.png/600px-Tusk_ACT1_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/wired.webp",
+    "source": "https://static.jojowiki.com/images/thumb/b/b6/latest/20261030155210/Wired_Infobox_Manga.png/600px-Wired_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/the-world.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/8a/latest/20220924001200/THE_WORLD_Infobox_Manga.PNG/600px-THE_WORLD_Infobox_Manga.PNG"
+  },
+  {
+    "file": "images/hero-race.webp",
+    "source": "https://jojo-portal.com/wp-content/themes/jojo-portal/sbr/assets/webp/pc/index/img_hero-visual-4.webp"
+  },
+  {
+    "file": "images/characters/great-tree.webp",
+    "source": "https://static.jojowiki.com/images/f/f0/latest/20241119052152/Great_Tree_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/dorothy-parker.webp",
+    "source": "https://static.jojowiki.com/images/3/32/latest/20251222025156/DorothyParker.jpg"
+  },
+  {
+    "file": "images/characters/smith.webp",
+    "source": "https://static.jojowiki.com/images/b/b5/latest/20251222023613/Smith_Infobox_Manga.jpg"
+  },
+  {
+    "file": "images/characters/baron-roocatugo.webp",
+    "source": "https://static.jojowiki.com/images/d/d8/latest/20240527185042/Baron_Roocatugo.PNG"
+  },
+  {
+    "file": "images/characters/mark-becker.webp",
+    "source": "https://static.jojowiki.com/images/d/d5/latest/20260220083837/Mark_Becker.PNG"
+  },
+  {
+    "file": "images/characters/david-hagen.webp",
+    "source": "https://static.jojowiki.com/images/1/16/latest/20260220083909/David_Hagen.PNG"
+  },
+  {
+    "file": "images/characters/paul-lukather.webp",
+    "source": "https://static.jojowiki.com/images/3/33/latest/20260220083928/Paul_Lucasa.PNG"
+  },
+  {
+    "file": "images/characters/nellyville.webp",
+    "source": "https://static.jojowiki.com/images/7/71/latest/20250409141130/Nellyville.png"
+  },
+  {
+    "file": "images/characters/virgin-mary.webp",
+    "source": "https://static.jojowiki.com/images/b/b6/latest/20261031180800/Virgin_Mary_Infobox_Manga.png"
+  },
+  {
+    "file": "images/characters/georgy-porgy.webp",
+    "source": "https://static.jojowiki.com/images/4/49/latest/20250409142524/Georgy_Porgy.png"
+  },
+  {
+    "file": "images/characters/mack-the-knife.webp",
+    "source": "https://static.jojowiki.com/images/f/ff/latest/20260220084431/Mack_the_Knife%27s_full_appearance_c32sbr.png"
+  },
+  {
+    "file": "images/characters/anne-joestar.webp",
+    "source": "https://static.jojowiki.com/images/c/ce/latest/20260220084714/Anne_Joestar.png"
+  },
+  {
+    "file": "images/characters/cyrus-and-mary-pendleton.webp",
+    "source": "https://static.jojowiki.com/images/4/44/latest/20240510172253/Cyrus_and_Mary_Pendleton.png"
+  },
+  {
+    "file": "images/characters/pendleton-children.webp",
+    "source": "https://static.jojowiki.com/images/b/bf/latest/20240510174048/Pendleton_Kids.png"
+  },
+  {
+    "file": "images/characters/arizona-desert-peoples.webp",
+    "source": "https://static.jojowiki.com/images/e/e0/latest/20251222022300/Arizona_Desert_Peoples.jpg"
+  },
+  {
+    "file": "images/characters/race-journalists.webp",
+    "source": "https://static.jojowiki.com/images/2/29/latest/20220305151615/SBR_Journalists.png"
+  },
+  {
+    "file": "images/characters/urmds-camel.webp",
+    "source": "https://static.jojowiki.com/images/e/e0/latest/20220315190917/Urmd%27s_Camel.png"
+  },
+  {
+    "file": "images/characters/pocolocos-grandfather.webp",
+    "source": "https://static.jojowiki.com/images/8/8a/latest/20250409143813/Pocoloco_Friend.png"
+  },
+  {
+    "file": "images/characters/pocolocos-fortune-teller.webp",
+    "source": "https://static.jojowiki.com/images/6/67/latest/20251222023300/Enyasbr.png"
+  },
+  {
+    "file": "images/characters/johnnys-ex-girlfriend.webp",
+    "source": "https://static.jojowiki.com/images/4/4f/latest/20251222023826/Johnny_girlfriend.jpg"
+  },
+  {
+    "file": "images/characters/corrupt-hospital-nurse.webp",
+    "source": "https://static.jojowiki.com/images/7/76/latest/20251222024017/Corrupt_nurse.jpg"
+  },
+  {
+    "file": "images/characters/sbr-limited-passengers.webp",
+    "source": "https://static.jojowiki.com/images/1/1d/latest/20220305151227/SBR_Train_Passengers_2.png"
+  },
+  {
+    "file": "images/characters/manure-covered-rider.webp",
+    "source": "https://static.jojowiki.com/images/0/08/latest/20251222024231/Manure-Covered_Rider.png"
+  },
+  {
+    "file": "images/characters/habitual-burglar.webp",
+    "source": "https://static.jojowiki.com/images/a/ac/latest/20210304010630/Habitual_Burglar.png"
+  },
+  {
+    "file": "images/characters/misguided-riders.webp",
+    "source": "https://static.jojowiki.com/images/6/64/latest/20251222024501/Misguided_Riders_3.png"
+  },
+  {
+    "file": "images/characters/stevens-first-love.webp",
+    "source": "https://static.jojowiki.com/images/2/2a/latest/20250409140312/Steven_Steel_Wife.png"
+  },
+  {
+    "file": "images/characters/shaved-monkey.webp",
+    "source": "https://static.jojowiki.com/images/0/0b/latest/20210221010732/Shaved_Monkey.png"
+  },
+  {
+    "file": "images/characters/cavalry-unit.webp",
+    "source": "https://static.jojowiki.com/images/4/45/latest/20210726222711/6th_Cavalry_Special_Reconnaissance_Unit_Av.png"
+  },
+  {
+    "file": "images/characters/gyros-siblings.webp",
+    "source": "https://static.jojowiki.com/images/a/a9/latest/20250420134332/Gyro_with_Brothers.png"
+  },
+  {
+    "file": "images/characters/kings-messenger.webp",
+    "source": "https://static.jojowiki.com/images/5/59/latest/20210726223002/Noble.png"
+  },
+  {
+    "file": "images/characters/beautiful-prisoner.webp",
+    "source": "https://static.jojowiki.com/images/e/e8/latest/20210726223103/Beautifulprisoner.png"
+  },
+  {
+    "file": "images/characters/diegos-wife.webp",
+    "source": "https://static.jojowiki.com/images/b/b1/latest/20250409142112/Diegowife.png"
+  },
+  {
+    "file": "images/characters/rocky-mountain-villagers.webp",
+    "source": "https://static.jojowiki.com/images/2/26/latest/20261120121104/Rocky_Mountain_Villagers.png"
+  },
+  {
+    "file": "images/characters/bear-corpse-dinosaur.webp",
+    "source": "https://static.jojowiki.com/images/5/52/latest/20261120112336/Bear_Corpse_Dinosaur.png"
+  },
+  {
+    "file": "images/characters/farm-worker.webp",
+    "source": "https://static.jojowiki.com/images/d/dd/latest/20210726223256/Farmwork.png"
+  },
+  {
+    "file": "images/characters/rat-dinosaurs.webp",
+    "source": "https://static.jojowiki.com/images/e/ef/latest/20261120112337/Rat_Dinosaurs.png"
+  },
+  {
+    "file": "images/characters/rocky-mountain-cougars.webp",
+    "source": "https://static.jojowiki.com/images/8/84/latest/20261120121106/Rocky_Mountain_Cougars.png"
+  },
+  {
+    "file": "images/characters/ringos-father.webp",
+    "source": "https://static.jojowiki.com/images/f/f7/latest/20260915155357/Ringofather.png"
+  },
+  {
+    "file": "images/characters/ringos-mother.webp",
+    "source": "https://static.jojowiki.com/images/7/70/latest/20251009031007/Ringomother.png"
+  },
+  {
+    "file": "images/characters/ringos-sisters.webp",
+    "source": "https://static.jojowiki.com/images/9/9c/latest/20251009031248/Ringosister.png"
+  },
+  {
+    "file": "images/characters/roadagain-attacker.webp",
+    "source": "https://static.jojowiki.com/images/c/c0/latest/20210726223438/Potatokiller.png"
+  },
+  {
+    "file": "images/characters/kansas-city-guard.webp",
+    "source": "https://static.jojowiki.com/images/b/bd/latest/20250409233750/Kansas_City_Guard.png"
+  },
+  {
+    "file": "images/characters/gyros-hospital-patient.webp",
+    "source": "https://static.jojowiki.com/images/d/db/latest/20250409153229/Gyro%27s_girlfriend.png"
+  },
+  {
+    "file": "images/characters/sugar-mountains-parents.webp",
+    "source": "https://static.jojowiki.com/images/3/3c/latest/20260915161045/SugarMtnParents.png"
+  },
+  {
+    "file": "images/characters/sugar-mountains-victims.webp",
+    "source": "https://static.jojowiki.com/images/5/5d/latest/20231021201905/SugarMountainVictimsAv.png"
+  },
+  {
+    "file": "images/characters/wisconsin-farmer-and-son.webp",
+    "source": "https://static.jojowiki.com/images/3/36/latest/20200430204406/Michigan_farmer_%26_son.png"
+  },
+  {
+    "file": "images/characters/milwaukee-notary.webp",
+    "source": "https://static.jojowiki.com/images/8/84/latest/20200430204411/Notaire.png"
+  },
+  {
+    "file": "images/characters/milwaukee-croupier.webp",
+    "source": "https://static.jojowiki.com/images/f/fb/latest/20200430204411/Croupier.png"
+  },
+  {
+    "file": "images/characters/milwaukee-gangsters.webp",
+    "source": "https://static.jojowiki.com/images/6/6e/latest/20191015220018/Chicago_gangsters.png"
+  },
+  {
+    "file": "images/characters/corpse-bearing-wolf.webp",
+    "source": "https://static.jojowiki.com/images/4/45/latest/20261026201514/Corpse-Bearing_Wolf.png"
+  },
+  {
+    "file": "images/characters/hot-pantss-brother.webp",
+    "source": "https://static.jojowiki.com/images/3/3b/latest/20260915161712/Hot_pants%27_brother.png"
+  },
+  {
+    "file": "images/characters/three-assassins.webp",
+    "source": "https://static.jojowiki.com/images/6/61/latest/20200430204410/Three_men_valentine.png"
+  },
+  {
+    "file": "images/characters/philadelphia-guards.webp",
+    "source": "https://static.jojowiki.com/images/8/80/latest/20200430205111/Philadelphia_guard.png"
+  },
+  {
+    "file": "images/characters/shooting-witnesses.webp",
+    "source": "https://static.jojowiki.com/images/9/98/latest/20210726225553/Witnesses.gif"
+  },
+  {
+    "file": "images/characters/coach-driver.webp",
+    "source": "https://static.jojowiki.com/images/d/d1/latest/20250412020055/Coach_driver.png"
+  },
+  {
+    "file": "images/characters/railroad-worker.webp",
+    "source": "https://static.jojowiki.com/images/c/c6/latest/20250412023737/Railroad_worker.png"
+  },
+  {
+    "file": "images/characters/victims-of-love-train.webp",
+    "source": "https://static.jojowiki.com/images/0/03/latest/20210726225326/Victims_of_love_train.gif"
+  },
+  {
+    "file": "images/characters/funnys-mother.webp",
+    "source": "https://static.jojowiki.com/images/c/ce/latest/20260221005949/Funny%27s_mother.png"
+  },
+  {
+    "file": "images/characters/funnys-dogs.webp",
+    "source": "https://static.jojowiki.com/images/7/7c/latest/20260221010129/Funny%27s_Dogs.jpg"
+  },
+  {
+    "file": "images/characters/funnys-father.webp",
+    "source": "https://static.jojowiki.com/images/4/40/latest/20260220091541/Funny%27s_father.png"
+  },
+  {
+    "file": "images/characters/diegos-fans.webp",
+    "source": "https://static.jojowiki.com/images/f/f4/latest/20260221010457/Diego%27s_fans.png"
+  },
+  {
+    "file": "images/stands/tusk-act2.webp",
+    "source": "https://static.jojowiki.com/images/thumb/5/5c/latest/20261107043304/Tusk_ACT2_SBR_Infobox_Manga.png/600px-Tusk_ACT2_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tusk-act3.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/82/latest/20261031142333/Tusk_ACT3_SBR_Infobox_Manga.png/600px-Tusk_ACT3_SBR_Infobox_Manga.png"
+  },
+  {
+    "file": "images/stands/tusk-act4.webp",
+    "source": "https://static.jojowiki.com/images/thumb/8/83/latest/20261107043715/Tusk_ACT4_SBR_Infobox_Manga.png/600px-Tusk_ACT4_SBR_Infobox_Manga.png"
+  }
+]

@@ -1,0 +1,1751 @@
+[
+  {
+    "id": "great-tree",
+    "name": "Grande Árvore de Sugar Mountain",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "A árvore da nascente testa quem retira algo de suas águas. O Stand associado impõe regras a quem aceita seus presentes.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Grande Árvore de Sugar Mountain",
+      "url": "https://jojowiki.com/Great_Tree"
+    },
+    "image": "images/characters/great-tree.webp",
+    "related": [
+      "sugar-mountain"
+    ],
+    "stands": [
+      "sugar-mountain-spring"
+    ]
+  },
+  {
+    "id": "steven-steel-s-secretary",
+    "name": "Secretário de Steven Steel",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Assistente que acompanha Steven na preparação da prova e o assessora durante a coletiva de imprensa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Steven Steel's Secretary",
+      "url": "https://jojowiki.com/Steven_Steel%27s_Secretary"
+    },
+    "image": "images/characters/steven-steel-s-secretary.webp",
+    "related": [
+      "steven-steel"
+    ]
+  },
+  {
+    "id": "steel-ball-run-staff",
+    "name": "Equipe da Steel Ball Run",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Funcionários encarregados da inscrição, fiscalização e logística da prova.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Steel Ball Run Staff",
+      "url": "https://jojowiki.com/Steel_Ball_Run_Staff"
+    },
+    "image": "images/characters/steel-ball-run-staff.webp",
+    "related": [
+      "steven-steel"
+    ]
+  },
+  {
+    "id": "race-admission-fee-thief",
+    "name": "Ladrão da taxa de inscrição",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Tenta levar o dinheiro das inscrições. É interceptado por Gyro na área de registro.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Race Admission Fee Thief",
+      "url": "https://jojowiki.com/Race_Admission_Fee_Thief"
+    },
+    "image": "images/characters/race-admission-fee-thief.webp",
+    "related": [
+      "gyro-zeppeli"
+    ]
+  },
+  {
+    "id": "sheriff-derek",
+    "name": "Xerife Derek",
+    "chapter": 2,
+    "debutLabel": "Capítulo 2",
+    "summary": "Xerife que recorre a Mountain Tim para investigar incidentes entre os inscritos na corrida.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Sheriff Derek",
+      "url": "https://jojowiki.com/Sheriff_Derek"
+    },
+    "image": "images/characters/sheriff-derek.webp",
+    "related": [
+      "mountain-tim"
+    ]
+  },
+  {
+    "id": "jesus-christ",
+    "name": "Jesus Cristo",
+    "chapter": 25,
+    "debutLabel": "Capítulo 25",
+    "summary": "Figura que aparece na narrativa sob a identidade de O Santo e está no centro da história das relíquias.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Jesus Christ",
+      "url": "https://jojowiki.com/Jesus_Christ"
+    },
+    "image": "images/characters/jesus-christ.webp",
+    "related": [
+      "joseph-of-arimathea"
+    ],
+    "spoilers": [
+      "O mangá relaciona suas relíquias aos fenômenos sobrenaturais e à verdadeira motivação de Valentine."
+    ],
+    "aliases": [
+      "O Santo",
+      "Jesus Christ"
+    ]
+  },
+  {
+    "id": "joseph-of-arimathea",
+    "name": "José de Arimateia",
+    "chapter": 25,
+    "debutLabel": "Capítulo 25",
+    "summary": "Discípulo que recebe instruções de Jesus em uma aparição do passado.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Joseph of Arimathea",
+      "url": "https://jojowiki.com/Joseph_of_Arimathea"
+    },
+    "image": "images/characters/joseph-of-arimathea.webp",
+    "related": [
+      "jesus-christ"
+    ],
+    "aliases": [
+      "Joseph of Arimathea"
+    ]
+  },
+  {
+    "id": "rina-higashikata",
+    "name": "Rina Higashikata",
+    "chapter": 95,
+    "debutLabel": "Capítulo 95",
+    "summary": "Jovem japonesa que viaja a bordo do navio do epílogo.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Rina Higashikata",
+      "url": "https://jojowiki.com/Rina_Higashikata"
+    },
+    "image": "images/characters/rina-higashikata.webp",
+    "related": [
+      "norisuke-higashikata-i",
+      "johnny-joestar"
+    ],
+    "nationality": "Japão"
+  },
+  {
+    "id": "gyro-s-mother",
+    "name": "Mãe de Gyro",
+    "chapter": 20,
+    "debutLabel": "Capítulo 20",
+    "summary": "Integrante da família Zeppeli que aparece em uma lembrança da juventude de Gyro.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Gyro's Mother",
+      "url": "https://jojowiki.com/Gyro%27s_Mother"
+    },
+    "image": "images/characters/gyro-s-mother.webp",
+    "related": [
+      "gyro-zeppeli",
+      "gregorio-zeppeli"
+    ],
+    "nationality": "Reino de Nápoles",
+    "affiliation": [
+      "Família Zeppeli"
+    ]
+  },
+  {
+    "id": "diego-s-mother",
+    "name": "Mãe de Diego",
+    "chapter": 30,
+    "debutLabel": "Capítulo 30",
+    "summary": "Criou Diego sozinha após a partida de Dario. Ela e o filho trabalharam juntos em uma fazenda.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Diego's Mother",
+      "url": "https://jojowiki.com/Diego%27s_Mother"
+    },
+    "image": "images/characters/diego-s-mother.webp",
+    "related": [
+      "diego-brando",
+      "dario"
+    ],
+    "spoilers": [
+      "Uma queimadura maltratada leva à sua morte. Diego guarda a lembrança da determinação da mãe."
+    ],
+    "nationality": "Reino Unido",
+    "affiliation": [
+      "Família Brando"
+    ]
+  },
+  {
+    "id": "dario",
+    "name": "Dario",
+    "chapter": 30,
+    "debutLabel": "Capítulo 30",
+    "summary": "Pai de Diego Brando, visto num episódio da infância do futuro jóquei.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Dario (Steel Ball Run)",
+      "url": "https://jojowiki.com/Dario_(Steel_Ball_Run)"
+    },
+    "image": "images/characters/dario.webp",
+    "related": [
+      "diego-brando",
+      "diego-s-mother"
+    ],
+    "nationality": "Reino Unido",
+    "affiliation": [
+      "Família Brando"
+    ]
+  },
+  {
+    "id": "danny",
+    "name": "Danny",
+    "chapter": 42,
+    "debutLabel": "Capítulo 42",
+    "summary": "Rato de estimação que Johnny escondeu do pai quando era criança.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Danny (Steel Ball Run)",
+      "url": "https://jojowiki.com/Danny_(Steel_Ball_Run)"
+    },
+    "image": "images/characters/danny.webp",
+    "related": [
+      "johnny-joestar",
+      "nicholas-joestar"
+    ]
+  },
+  {
+    "id": "wekapipo-s-sister",
+    "name": "Irmã de Wekapipo",
+    "chapter": 51,
+    "debutLabel": "Capítulo 51",
+    "summary": "Napolitana cuja relação com um membro da Guarda Real aparece na história da família.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Wekapipo's Sister",
+      "url": "https://jojowiki.com/Wekapipo%27s_Sister"
+    },
+    "image": "images/characters/wekapipo-s-sister.webp",
+    "related": [
+      "wekapipo",
+      "wekapipo-s-brother-in-law"
+    ],
+    "spoilers": [
+      "Sofre violência do marido. Gyro mais tarde conta a Wekapipo o que descobriu sobre ela."
+    ],
+    "nationality": "Reino de Nápoles"
+  },
+  {
+    "id": "wekapipo-s-brother-in-law",
+    "name": "Cunhado de Wekapipo",
+    "chapter": 51,
+    "debutLabel": "Capítulo 51",
+    "summary": "Integrante da Guarda Real de Nápoles. Por meio da guarda, aprendeu a técnica Wrecking Ball.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Wekapipo's Brother-in-Law",
+      "url": "https://jojowiki.com/Wekapipo%27s_Brother-in-Law"
+    },
+    "image": "images/characters/wekapipo-s-brother-in-law.webp",
+    "related": [
+      "wekapipo",
+      "wekapipo-s-sister"
+    ],
+    "nationality": "Reino de Nápoles",
+    "affiliation": [
+      "Guarda Real de Nápoles"
+    ],
+    "spin": true,
+    "abilities": [
+      "Wrecking Ball"
+    ]
+  },
+  {
+    "id": "silver-bullet",
+    "name": "Silver Bullet",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "O cavalo montado por Diego Brando na Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Silver Bullet",
+      "url": "https://jojowiki.com/Silver_Bullet"
+    },
+    "image": "images/characters/silver-bullet.webp",
+    "related": [
+      "diego-brando"
+    ],
+    "race": "Montaria de Diego Brando.",
+    "saddle": {
+      "number": "001"
+    }
+  },
+  {
+    "id": "valkyrie",
+    "name": "Valkyrie",
+    "chapter": 2,
+    "debutLabel": "Capítulo 2",
+    "summary": "Montaria com a qual Gyro percorre os Estados Unidos na Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Valkyrie",
+      "url": "https://jojowiki.com/Valkyrie"
+    },
+    "image": "images/characters/valkyrie.webp",
+    "related": [
+      "gyro-zeppeli"
+    ],
+    "race": "Montaria de Gyro Zeppeli.",
+    "saddle": {
+      "number": "B-636"
+    }
+  },
+  {
+    "id": "slow-dancer",
+    "name": "Slow Dancer",
+    "chapter": 4,
+    "debutLabel": "Capítulo 4",
+    "summary": "Montaria da raça Appaloosa escolhida por Johnny para a Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Slow Dancer",
+      "url": "https://jojowiki.com/Slow_Dancer"
+    },
+    "image": "images/characters/slow-dancer.webp",
+    "related": [
+      "johnny-joestar"
+    ],
+    "race": "Montaria de Johnny Joestar.",
+    "saddle": {
+      "number": "939"
+    }
+  },
+  {
+    "id": "ghost-rider-in-the-sky",
+    "name": "Ghost Rider in the Sky",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "O cavalo de Mountain Tim. Seu nome remete à canção de Stan Jones.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Ghost Rider in the Sky",
+      "url": "https://jojowiki.com/Ghost_Rider_in_the_Sky"
+    },
+    "image": "images/characters/ghost-rider-in-the-sky.webp",
+    "related": [
+      "mountain-tim"
+    ],
+    "race": "Montaria de Mountain Tim."
+  },
+  {
+    "id": "dorothy-parker",
+    "name": "Dorothy Parker",
+    "chapter": 3,
+    "debutLabel": "Capítulo 3",
+    "summary": "É mencionada nas lembranças de Johnny sobre a fama que teve como jóquei. É identificada por uma fotografia.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Dorothy Parker",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Dorothy_Parker"
+    },
+    "image": "images/characters/dorothy-parker.webp",
+    "related": [
+      "johnny-joestar"
+    ]
+  },
+  {
+    "id": "smith",
+    "name": "Smith",
+    "chapter": 3,
+    "debutLabel": "Capítulo 3",
+    "summary": "Fã de teatro que espera na fila para assistir a uma peça. Discute com Johnny quando ele fura a fila.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Smith",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Smith"
+    },
+    "image": "images/characters/smith.webp",
+    "related": [
+      "johnny-joestar"
+    ],
+    "spoilers": [
+      "Atira em Johnny com uma derringer, atingindo sua coluna."
+    ]
+  },
+  {
+    "id": "baron-roocatugo",
+    "name": "Barão Roocatugo",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Inscrito alemão que decide correr em um automóvel.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Barão Roocatugo",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Baron_Roocatugo"
+    },
+    "image": "images/characters/baron-roocatugo.webp",
+    "racer": true,
+    "spoilers": [
+      "Abandona a prova por causa do consumo de combustível."
+    ],
+    "nationality": "Alemanha",
+    "aliases": [
+      "Baron Roocatugo"
+    ],
+    "race": "Disputa a primeira etapa em um automóvel."
+  },
+  {
+    "id": "mark-becker",
+    "name": "Mark Becker",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Inscrito na Steel Ball Run, citado nos registros da primeira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mark Becker",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Mark_Becker"
+    },
+    "image": "images/characters/mark-becker.webp",
+    "related": [
+      "benjamin-boomboom"
+    ],
+    "racer": true,
+    "spoilers": [
+      "É morto pela família Boomboom na primeira etapa."
+    ]
+  },
+  {
+    "id": "david-hagen",
+    "name": "David Hagen",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Inscrito na Steel Ball Run, citado nos registros da primeira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — David Hagen",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#David_Hagen"
+    },
+    "image": "images/characters/david-hagen.webp",
+    "related": [
+      "andre-boomboom"
+    ],
+    "racer": true,
+    "spoilers": [
+      "É morto pela família Boomboom na primeira etapa."
+    ]
+  },
+  {
+    "id": "paul-lukather",
+    "name": "Paul Lukather",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Inscrito na Steel Ball Run, citado nos registros da primeira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Paul Lukather",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Paul_Lukather"
+    },
+    "image": "images/characters/paul-lukather.webp",
+    "related": [
+      "l-a-boomboom"
+    ],
+    "racer": true,
+    "spoilers": [
+      "É morto pela família Boomboom na primeira etapa."
+    ]
+  },
+  {
+    "id": "dixie-chicken",
+    "name": "Dixie Chicken",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor americano listado nas tabelas da prova.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Dixie Chicken",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Dixie_Chicken"
+    },
+    "racer": true,
+    "nationality": "Estados Unidos",
+    "horse": "Ramblin’ Man",
+    "race": "Oitavo na 1ª etapa e nono na 5ª."
+  },
+  {
+    "id": "zenyatta-mondatta",
+    "name": "Zenyatta Mondatta",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor indiano que disputa a corrida com Roxanne.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Zenyatta Mondatta",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Zenyatta_Mondatta"
+    },
+    "racer": true,
+    "nationality": "Índia",
+    "horse": "Roxanne",
+    "race": "Sétimo na 2ª etapa e oitavo na 6ª."
+  },
+  {
+    "id": "caravan-serai",
+    "name": "Caravan Serai",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor mexicano que disputa a corrida com Moon Flower.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Caravan Serai",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Caravan_Serai"
+    },
+    "racer": true,
+    "nationality": "México",
+    "horse": "Moon Flower",
+    "race": "Décimo terceiro na 1ª etapa e sétimo na 5ª."
+  },
+  {
+    "id": "nellyville",
+    "name": "Nellyville",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor dos Estados Unidos que monta Country Grammar.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Nellyville",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Nellyville"
+    },
+    "image": "images/characters/nellyville.webp",
+    "racer": true,
+    "nationality": "Estados Unidos",
+    "horse": "Country Grammar",
+    "race": "Quinto lugar na classificação final, com 122 pontos."
+  },
+  {
+    "id": "billy-white",
+    "name": "Billy White",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor dos Estados Unidos que monta Love Unlimited.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Billy White",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Billy_White"
+    },
+    "racer": true,
+    "nationality": "Estados Unidos",
+    "horse": "Love Unlimited",
+    "race": "Vigésimo segundo na 1ª etapa e décimo quarto na 5ª."
+  },
+  {
+    "id": "iglesias",
+    "name": "Iglesias",
+    "chapter": 12,
+    "debutLabel": "Capítulo 12",
+    "summary": "Competidor português que monta Natalie.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Iglesias",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Iglesias"
+    },
+    "racer": true,
+    "nationality": "Portugal",
+    "horse": "Natalie",
+    "race": "Vigésimo terceiro na 1ª etapa e décimo segundo na 5ª."
+  },
+  {
+    "id": "baron-lippi",
+    "name": "Barão Lippi",
+    "chapter": 15,
+    "debutLabel": "Capítulo 15",
+    "summary": "Nobre do Reino de Nápoles, mencionado como antigo senhor de Marco.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Barão Lippi",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Baron_Lippi"
+    },
+    "related": [
+      "marco",
+      "gyro-zeppeli"
+    ],
+    "nationality": "Reino de Nápoles"
+  },
+  {
+    "id": "dell-ovo-iii",
+    "name": "Dell’Ovo III",
+    "chapter": 24,
+    "debutLabel": "Capítulo 24",
+    "summary": "Monarca do Reino de Nápoles, a serviço de quem está a família Zeppeli.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Dell’Ovo III",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Dell'Ovo_III"
+    },
+    "related": [
+      "gyro-zeppeli",
+      "gregorio-zeppeli"
+    ],
+    "nationality": "Reino de Nápoles"
+  },
+  {
+    "id": "virgin-mary",
+    "name": "Virgem Maria",
+    "chapter": 25,
+    "debutLabel": "Capítulo 25",
+    "summary": "Figura religiosa citada por Johnny em suas lembranças.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Virgem Maria",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Virgin_Mary"
+    },
+    "image": "images/characters/virgin-mary.webp",
+    "related": [
+      "johnny-joestar",
+      "jesus-christ"
+    ]
+  },
+  {
+    "id": "saint-peter",
+    "name": "São Pedro",
+    "chapter": 27,
+    "debutLabel": "Capítulo 27",
+    "summary": "Um dos santos que Johnny menciona ao comentar a devoção às relíquias.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — São Pedro",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Saint_Peter"
+    },
+    "related": [
+      "johnny-joestar"
+    ]
+  },
+  {
+    "id": "saint-mark",
+    "name": "São Marcos",
+    "chapter": 27,
+    "debutLabel": "Capítulo 27",
+    "summary": "Santo lembrado na história sobre a transferência de suas relíquias de Alexandria para Veneza.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — São Marcos",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Saint_Mark"
+    },
+    "related": [
+      "johnny-joestar"
+    ]
+  },
+  {
+    "id": "kanye",
+    "name": "Kanye",
+    "chapter": 23.2,
+    "debutLabel": "Capítulo extra 2 (citado)",
+    "summary": "Competidor citado nas tabelas de classificação.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Kanye",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Kanye"
+    },
+    "racer": true,
+    "race": "Décimo terceiro nas etapas 2 e 5."
+  },
+  {
+    "id": "shigechi",
+    "name": "Shigechi",
+    "chapter": 23.2,
+    "debutLabel": "Capítulo extra 2 (citado)",
+    "summary": "Competidor cujo nome aparece nas tabelas da prova.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Shigechi",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Shigechi"
+    },
+    "racer": true,
+    "race": "Décimo quarto na 2ª etapa e décimo quinto na 5ª."
+  },
+  {
+    "id": "tarkus",
+    "name": "Tarkus",
+    "chapter": 23.2,
+    "debutLabel": "Capítulo extra 2 (citado)",
+    "summary": "Competidor citado nos resultados intermediários da Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Tarkus",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Tarkus"
+    },
+    "racer": true,
+    "race": "Décimo sétimo na 2ª etapa e décimo sexto na 5ª."
+  },
+  {
+    "id": "georgy-porgy",
+    "name": "Georgy Porgy",
+    "chapter": 23.2,
+    "debutLabel": "Capítulo extra 2 (citado)",
+    "summary": "Competidor francês citado nos resultados da corrida.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Georgy Porgy",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Georgy_Porgy"
+    },
+    "image": "images/characters/georgy-porgy.webp",
+    "racer": true,
+    "nationality": "França",
+    "race": "Quarto lugar geral, com 123 pontos."
+  },
+  {
+    "id": "mack-the-knife",
+    "name": "Mack the Knife",
+    "chapter": 23.2,
+    "debutLabel": "Capítulo extra 2 (citado); capítulo 32 (em cena)",
+    "summary": "Competidor que ultrapassa Gaucho no trecho final da terceira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mack the Knife",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Mack_the_Knife"
+    },
+    "image": "images/characters/mack-the-knife.webp",
+    "related": [
+      "gaucho"
+    ],
+    "racer": true
+  },
+  {
+    "id": "saint-francis-xavier",
+    "name": "São Francisco Xavier",
+    "chapter": 31,
+    "debutLabel": "Capítulo 31",
+    "summary": "Missionário citado nas explicações sobre santos e suas relíquias.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — São Francisco Xavier",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Saint_Francis_Xavier"
+    },
+    "related": [
+      "jesus-christ"
+    ]
+  },
+  {
+    "id": "rotters-club",
+    "name": "Rotters’ Club",
+    "chapter": 40,
+    "debutLabel": "Capítulo 40",
+    "summary": "Competidor citado nas tabelas da Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Rotters’ Club",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Rotters'_Club"
+    },
+    "racer": true,
+    "race": "Nono na quarta etapa."
+  },
+  {
+    "id": "anne-joestar",
+    "name": "Anne Joestar",
+    "chapter": 42,
+    "debutLabel": "Capítulo 42",
+    "summary": "Mãe de Nicholas e Johnny, vista em uma refeição em família.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Anne Joestar",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Anne_Joestar"
+    },
+    "image": "images/characters/anne-joestar.webp",
+    "related": [
+      "johnny-joestar",
+      "nicholas-joestar",
+      "george-joestar-ii"
+    ],
+    "affiliation": [
+      "Família Joestar"
+    ]
+  },
+  {
+    "id": "nightfly",
+    "name": "Nightfly",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "Competidor conhecido pela tabela da quinta etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Nightfly",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Nightfly"
+    },
+    "racer": true,
+    "race": "Oitavo na quinta etapa."
+  },
+  {
+    "id": "mister",
+    "name": "Mister",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "Participante identificado por um nome cortado na tabela de resultados.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mister",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Mister"
+    },
+    "racer": true,
+    "race": "Décimo oitavo na quinta etapa."
+  },
+  {
+    "id": "cyrus-and-mary-pendleton",
+    "name": "Cyrus e Mary Pendleton",
+    "chapter": 61,
+    "debutLabel": "Capítulo 61",
+    "summary": "Avós de Lucy Steel, vistos nas lembranças da família Pendleton.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Cyrus e Mary Pendleton",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Cyrus_and_Mary_Pendleton"
+    },
+    "image": "images/characters/cyrus-and-mary-pendleton.webp",
+    "related": [
+      "lucy-steel",
+      "alice-pendleton"
+    ],
+    "affiliation": [
+      "Família Pendleton"
+    ]
+  },
+  {
+    "id": "alice-pendleton",
+    "name": "Alice Pendleton",
+    "chapter": 61,
+    "debutLabel": "Capítulo 61",
+    "summary": "Mãe de Lucy Steel. Sua história é contada nas lembranças da família Pendleton.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Alice Pendleton",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Alice_Pendleton"
+    },
+    "related": [
+      "lucy-steel",
+      "cyrus-and-mary-pendleton"
+    ],
+    "affiliation": [
+      "Família Pendleton"
+    ]
+  },
+  {
+    "id": "pendleton-children",
+    "name": "Irmãos de Lucy Steel",
+    "chapter": 61,
+    "debutLabel": "Capítulo 61",
+    "summary": "Tom, Will, Charles, Liza e Lizzie fazem parte da família numerosa em que Lucy cresceu.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Irmãos de Lucy Steel",
+      "url": "https://jojowiki.com/Minor_Characters/Part_7#Pendleton_Children"
+    },
+    "image": "images/characters/pendleton-children.webp",
+    "related": [
+      "lucy-steel",
+      "alice-pendleton"
+    ],
+    "affiliation": [
+      "Família Pendleton"
+    ],
+    "aliases": [
+      "Tom Pendleton",
+      "Will Pendleton",
+      "Charles Pendleton",
+      "Liza Pendleton",
+      "Lizzie Pendleton"
+    ]
+  },
+  {
+    "id": "arizona-desert-peoples",
+    "name": "Povos do deserto do Arizona",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Comunidade indígena que vive no deserto do Arizona e à qual pertencem Sandman e sua irmã.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Povos do deserto do Arizona",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Arizona_Desert_Peoples"
+    },
+    "image": "images/characters/arizona-desert-peoples.webp",
+    "related": [
+      "sandman",
+      "she-who-dances-with-the-leaves"
+    ]
+  },
+  {
+    "id": "race-journalists",
+    "name": "Jornalistas da Steel Ball Run",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Repórteres que questionam Steven sobre as regras durante a coletiva de imprensa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Jornalistas da Steel Ball Run",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Steel_Ball_Run_Journalists"
+    },
+    "image": "images/characters/race-journalists.webp",
+    "related": [
+      "steven-steel"
+    ],
+    "race": "Cobertura jornalística."
+  },
+  {
+    "id": "urmds-camel",
+    "name": "Camelo de Urmd",
+    "chapter": 1,
+    "debutLabel": "Capítulo 1",
+    "summary": "Montaria que Urmd Avdul traz para disputar a Steel Ball Run.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Camelo de Urmd",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Urmd's_Camel"
+    },
+    "image": "images/characters/urmds-camel.webp",
+    "related": [
+      "urmd-avdul"
+    ],
+    "race": "Montaria de Urmd Avdul."
+  },
+  {
+    "id": "pocolocos-grandfather",
+    "name": "Avô de Pocoloco",
+    "chapter": 2,
+    "debutLabel": "Capítulo 2",
+    "summary": "Trabalhador rural que aconselha o neto antes da corrida.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Avô de Pocoloco",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Pocoloco's_Grandfather"
+    },
+    "image": "images/characters/pocolocos-grandfather.webp",
+    "related": [
+      "pocoloco"
+    ]
+  },
+  {
+    "id": "pocolocos-fortune-teller",
+    "name": "Vidente de Pocoloco",
+    "chapter": 2,
+    "debutLabel": "Capítulo 2 (citada); capítulo 6 (em cena)",
+    "summary": "Cartomante que prevê um período de grande sorte na vida de Pocoloco.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Vidente de Pocoloco",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Pocoloco's_Fortune_Teller"
+    },
+    "image": "images/characters/pocolocos-fortune-teller.webp",
+    "related": [
+      "pocoloco"
+    ]
+  },
+  {
+    "id": "pocolocos-father",
+    "name": "Pai de Pocoloco",
+    "chapter": 2,
+    "debutLabel": "Capítulo 2",
+    "summary": "Pai de Pocoloco, cuja liberdade após a abolição da escravidão é lembrada pelo avô.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pai de Pocoloco",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Pocoloco's_Father"
+    },
+    "related": [
+      "pocoloco",
+      "pocolocos-grandfather"
+    ]
+  },
+  {
+    "id": "johnnys-ex-girlfriend",
+    "name": "Ex-namorada de Johnny",
+    "chapter": 3,
+    "debutLabel": "Capítulo 3",
+    "summary": "Acompanha Johnny na fila do teatro nos tempos em que ele ainda era um jóquei famoso.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Ex-namorada de Johnny",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Johnny's_Ex-Girlfriend"
+    },
+    "image": "images/characters/johnnys-ex-girlfriend.webp",
+    "related": [
+      "johnny-joestar",
+      "smith"
+    ]
+  },
+  {
+    "id": "corrupt-hospital-nurse",
+    "name": "Enfermeiro do hospital",
+    "chapter": 3,
+    "debutLabel": "Capítulo 3",
+    "summary": "Trabalha no hospital que recebe Johnny após o incidente no teatro.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Enfermeiro do hospital",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Corrupt_Hospital_Nurse"
+    },
+    "image": "images/characters/corrupt-hospital-nurse.webp",
+    "related": [
+      "johnny-joestar"
+    ],
+    "spoilers": [
+      "Furta sangue do paciente para revenda."
+    ]
+  },
+  {
+    "id": "sandmans-parents",
+    "name": "Pais de Sandman",
+    "chapter": 4,
+    "debutLabel": "Capítulo 4",
+    "summary": "Lembrados por uma esmeralda de família que a irmã de Sandman entrega a ele antes da prova.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pais de Sandman",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Sandman's_Parents"
+    },
+    "related": [
+      "sandman",
+      "she-who-dances-with-the-leaves"
+    ]
+  },
+  {
+    "id": "race-commentators",
+    "name": "Narradores da corrida",
+    "chapter": 4,
+    "debutLabel": "Capítulo 4",
+    "summary": "Vozes que relatam as posições dos competidores e os incidentes ao longo da corrida.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Narradores da corrida",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Live_Commentators"
+    },
+    "related": [
+      "steven-steel"
+    ],
+    "race": "Transmissão da prova."
+  },
+  {
+    "id": "sbr-limited-passengers",
+    "name": "Passageiros do Steel Ball Run Limited",
+    "chapter": 5,
+    "debutLabel": "Capítulo 5",
+    "summary": "Convidados, jornalistas e juízes acompanham a primeira etapa de um trem que segue a prova.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Passageiros do Steel Ball Run Limited",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Steel_Ball_Run_Limited_Passengers"
+    },
+    "image": "images/characters/sbr-limited-passengers.webp",
+    "related": [
+      "steven-steel",
+      "lucy-steel"
+    ]
+  },
+  {
+    "id": "manure-covered-rider",
+    "name": "Cavaleira coberta de esterco",
+    "chapter": 7,
+    "debutLabel": "Capítulo 7",
+    "summary": "Participante vista no pelotão atrás dos primeiros colocados, durante a primeira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Cavaleira coberta de esterco",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Manure-Covered_Rider"
+    },
+    "image": "images/characters/manure-covered-rider.webp",
+    "related": [
+      "pocoloco"
+    ],
+    "racer": true
+  },
+  {
+    "id": "habitual-burglar",
+    "name": "Ladrão procurado",
+    "chapter": 7,
+    "debutLabel": "Capítulo 7",
+    "summary": "Foragido com recompensa de 500 dólares que corre disfarçado no pelotão de trás.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Ladrão procurado",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Habitual_Burglar"
+    },
+    "image": "images/characters/habitual-burglar.webp",
+    "related": [
+      "pocoloco"
+    ],
+    "racer": true
+  },
+  {
+    "id": "misguided-riders",
+    "name": "Cavaleiros fora da rota",
+    "chapter": 7,
+    "debutLabel": "Capítulo 7",
+    "summary": "Grupo que, ao seguir Sandman, chega a uma ravina na primeira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Cavaleiros fora da rota",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Misguided_Riders"
+    },
+    "image": "images/characters/misguided-riders.webp",
+    "related": [
+      "sandman",
+      "pocoloco"
+    ],
+    "racer": true
+  },
+  {
+    "id": "stevens-first-love",
+    "name": "Primeiro amor de Steven",
+    "chapter": 11.5,
+    "debutLabel": "Capítulo extra 1",
+    "summary": "Filha de um florista que conheceu Steven quando ele tinha quinze anos.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Primeiro amor de Steven",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Steven's_First_Love"
+    },
+    "image": "images/characters/stevens-first-love.webp",
+    "related": [
+      "steven-steel"
+    ],
+    "spoilers": [
+      "Morre em um acidente de carruagem."
+    ]
+  },
+  {
+    "id": "shaved-monkey",
+    "name": "Macaco raspado",
+    "chapter": 11.5,
+    "debutLabel": "Capítulo extra 1",
+    "summary": "Animal que um promotor tenta apresentar ao público como um extraterrestre, em um episódio do passado de Steven.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Macaco raspado",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Shaved_Monkey"
+    },
+    "image": "images/characters/shaved-monkey.webp",
+    "related": [
+      "steven-steel"
+    ]
+  },
+  {
+    "id": "emerald-prospector",
+    "name": "Garimpeiro de esmeraldas",
+    "chapter": 13,
+    "debutLabel": "Capítulo 13",
+    "summary": "Homem citado por Mountain Tim em seu relato sobre o Palmo do Diabo.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Garimpeiro de esmeraldas",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Emerald_Prospector"
+    },
+    "related": [
+      "mountain-tim"
+    ],
+    "stands": [
+      "unnamed-prospector"
+    ],
+    "spoilers": [
+      "Desperta uma habilidade de Stand e passa a usá-la contra outras pessoas."
+    ]
+  },
+  {
+    "id": "cavalry-unit",
+    "name": "Unidade de Reconhecimento da 6ª Cavalaria",
+    "chapter": 13,
+    "debutLabel": "Capítulo 13",
+    "summary": "Unidade militar da qual Mountain Tim fazia parte antes da corrida.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Unidade de Reconhecimento da 6ª Cavalaria",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#6th_Cavalry_Special_Reconnaissance_Unit"
+    },
+    "image": "images/characters/cavalry-unit.webp",
+    "related": [
+      "mountain-tim"
+    ]
+  },
+  {
+    "id": "benjamins-ex-wife",
+    "name": "Ex-mulher de Benjamin",
+    "chapter": 16,
+    "debutLabel": "Capítulo 16",
+    "summary": "Mãe de André e L.A. Boomboom. Benjamin relembra a separação durante a travessia do deserto.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Ex-mulher de Benjamin",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Benjamin's_Ex-Wife"
+    },
+    "related": [
+      "benjamin-boomboom",
+      "andre-boomboom",
+      "l-a-boomboom"
+    ]
+  },
+  {
+    "id": "gyros-siblings",
+    "name": "Irmãos de Gyro",
+    "chapter": 20,
+    "debutLabel": "Capítulo 20",
+    "summary": "Quatro irmãos mais novos de Gyro, vistos na casa dos Zeppeli.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Irmãos de Gyro",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Gyro's_Siblings"
+    },
+    "image": "images/characters/gyros-siblings.webp",
+    "related": [
+      "gyro-zeppeli",
+      "gregorio-zeppeli"
+    ]
+  },
+  {
+    "id": "kings-messenger",
+    "name": "Mensageiro do rei",
+    "chapter": 20,
+    "debutLabel": "Capítulo 20",
+    "summary": "Intermediário entre a corte napolitana e a família Zeppeli.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mensageiro do rei",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#King's_Messenger"
+    },
+    "image": "images/characters/kings-messenger.webp",
+    "related": [
+      "gyro-zeppeli",
+      "gregorio-zeppeli",
+      "dell-ovo-iii"
+    ]
+  },
+  {
+    "id": "gregorios-father",
+    "name": "Pai de Gregorio",
+    "chapter": 20,
+    "debutLabel": "Capítulo 20",
+    "summary": "Avô paterno de Gyro, citado na transmissão da técnica do Spin pelos Zeppeli.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pai de Gregorio",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Gregorio's_Father"
+    },
+    "related": [
+      "gregorio-zeppeli",
+      "gyro-zeppeli"
+    ],
+    "spin": true,
+    "abilities": [
+      "Spin"
+    ]
+  },
+  {
+    "id": "gregorios-grandfather",
+    "name": "Avô de Gregorio",
+    "chapter": 20,
+    "debutLabel": "Capítulo 20",
+    "summary": "Bisavô paterno de Gyro. A família o menciona entre os mestres que ensinaram o Spin à geração seguinte.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Avô de Gregorio",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Gregorio's_Grandfather"
+    },
+    "related": [
+      "gregorio-zeppeli",
+      "gyro-zeppeli"
+    ],
+    "spin": true,
+    "abilities": [
+      "Spin"
+    ]
+  },
+  {
+    "id": "beautiful-prisoner",
+    "name": "Prisioneira do interlúdio",
+    "chapter": 24,
+    "debutLabel": "Capítulo 24",
+    "summary": "Condenada que aparece numa lembrança do treinamento de Gyro como executor.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Prisioneira do interlúdio",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Beautiful_Prisoner"
+    },
+    "image": "images/characters/beautiful-prisoner.webp",
+    "related": [
+      "gyro-zeppeli"
+    ]
+  },
+  {
+    "id": "diegos-wife",
+    "name": "Esposa de Diego",
+    "chapter": 28,
+    "debutLabel": "Capítulo 28",
+    "summary": "Mulher de 83 anos que se casa com Diego quando ele tem vinte. A união é lembrada no percurso pelas Rochosas.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Esposa de Diego",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Diego's_Wife"
+    },
+    "image": "images/characters/diegos-wife.webp",
+    "related": [
+      "diego-brando"
+    ]
+  },
+  {
+    "id": "rocky-mountain-villagers",
+    "name": "Moradores das Montanhas Rochosas",
+    "chapter": 28,
+    "debutLabel": "Capítulo 28",
+    "summary": "Recebem os competidores em um vilarejo no trajeto da terceira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Moradores das Montanhas Rochosas",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Rocky_Mountain_Villagers"
+    },
+    "image": "images/characters/rocky-mountain-villagers.webp",
+    "related": [
+      "dr-ferdinand",
+      "diego-brando"
+    ],
+    "spoilers": [
+      "Ferdinand os transforma em dinossauros mediante Scary Monsters."
+    ]
+  },
+  {
+    "id": "bear-corpse-dinosaur",
+    "name": "Urso transformado",
+    "chapter": 28,
+    "debutLabel": "Capítulo 28",
+    "summary": "Urso encontrado por Johnny e Gyro nas Montanhas Rochosas.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Urso transformado",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Bear_Corpse_Dinosaur"
+    },
+    "image": "images/characters/bear-corpse-dinosaur.webp",
+    "related": [
+      "dr-ferdinand",
+      "gyro-zeppeli"
+    ],
+    "spoilers": [
+      "Scary Monsters transforma o cadáver do urso em dinossauro."
+    ]
+  },
+  {
+    "id": "farm-worker",
+    "name": "Trabalhador da fazenda",
+    "chapter": 30,
+    "debutLabel": "Capítulo 30",
+    "summary": "Homem para quem Diego e sua mãe trabalham em uma lembrança da infância dele.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Trabalhador da fazenda",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Farm_Worker"
+    },
+    "image": "images/characters/farm-worker.webp",
+    "related": [
+      "diego-brando",
+      "diego-s-mother"
+    ]
+  },
+  {
+    "id": "farm-workers-family",
+    "name": "Esposa e filha do trabalhador",
+    "chapter": 30,
+    "debutLabel": "Capítulo 30",
+    "summary": "Família mencionada pela mãe de Diego em uma das lembranças da fazenda.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Esposa e filha do trabalhador",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Farm_Worker's_Wife_and_Daughter"
+    },
+    "related": [
+      "farm-worker",
+      "diego-s-mother"
+    ]
+  },
+  {
+    "id": "rat-dinosaurs",
+    "name": "Ratos transformados",
+    "chapter": 30,
+    "debutLabel": "Capítulo 30",
+    "summary": "Animais encontrados por Johnny e Gyro quando passam pelo vilarejo das Rochosas.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Ratos transformados",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Rat_Dinosaurs"
+    },
+    "image": "images/characters/rat-dinosaurs.webp",
+    "related": [
+      "dr-ferdinand",
+      "johnny-joestar"
+    ],
+    "spoilers": [
+      "Scary Monsters os transforma em pequenos dinossauros."
+    ]
+  },
+  {
+    "id": "rocky-mountain-cougars",
+    "name": "Pumas das Montanhas Rochosas",
+    "chapter": 31,
+    "debutLabel": "Capítulo 31",
+    "summary": "Felinos selvagens envolvidos no encontro com Ferdinand durante a terceira etapa.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pumas das Montanhas Rochosas",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Rocky_Mountain_Cougars"
+    },
+    "image": "images/characters/rocky-mountain-cougars.webp",
+    "related": [
+      "dr-ferdinand"
+    ]
+  },
+  {
+    "id": "ringos-father",
+    "name": "Pai de Ringo",
+    "chapter": 35,
+    "debutLabel": "Capítulo 35",
+    "summary": "Fazendeiro recrutado para a guerra no passado da família Roadagain.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pai de Ringo",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Ringo's_Father"
+    },
+    "image": "images/characters/ringos-father.webp",
+    "related": [
+      "ringo-roadagain",
+      "ringos-mother"
+    ],
+    "spoilers": [
+      "Deserta, é preso e morre de doença."
+    ]
+  },
+  {
+    "id": "ringos-mother",
+    "name": "Mãe de Ringo",
+    "chapter": 35,
+    "debutLabel": "Capítulo 35",
+    "summary": "Cria os filhos em uma cabana após a família deixar a comunidade onde vivia.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mãe de Ringo",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Ringo's_Mother"
+    },
+    "image": "images/characters/ringos-mother.webp",
+    "related": [
+      "ringo-roadagain",
+      "ringos-sisters"
+    ]
+  },
+  {
+    "id": "ringos-sisters",
+    "name": "Irmãs de Ringo",
+    "chapter": 35,
+    "debutLabel": "Capítulo 35",
+    "summary": "Duas irmãs sem nome, que aparecem nas lembranças de Ringo.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Irmãs de Ringo",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Ringo's_Sisters"
+    },
+    "image": "images/characters/ringos-sisters.webp",
+    "related": [
+      "ringo-roadagain",
+      "ringos-mother"
+    ]
+  },
+  {
+    "id": "roadagain-attacker",
+    "name": "Invasor da casa dos Roadagain",
+    "chapter": 35,
+    "debutLabel": "Capítulo 35",
+    "summary": "Soldado que invade a casa de Ringo durante sua infância.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Invasor da casa dos Roadagain",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Roadagain_Family_Killer"
+    },
+    "image": "images/characters/roadagain-attacker.webp",
+    "related": [
+      "ringo-roadagain",
+      "ringos-sisters"
+    ],
+    "spoilers": [
+      "Ataca a família de Ringo, que reage para se defender."
+    ]
+  },
+  {
+    "id": "kansas-city-guard",
+    "name": "Guarda de Kansas City",
+    "chapter": 36,
+    "debutLabel": "Capítulo 36",
+    "summary": "Guarda a entrada do prédio do governo onde Lucy procura Steven.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Guarda de Kansas City",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Kansas_City_Guard"
+    },
+    "image": "images/characters/kansas-city-guard.webp",
+    "related": [
+      "lucy-steel",
+      "steven-steel"
+    ]
+  },
+  {
+    "id": "gyros-hospital-patient",
+    "name": "Paciente de Gyro",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "Paciente que aparece em uma lembrança do período em que Gyro trabalhava num hospital.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Paciente de Gyro",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Gyro's_Hospital_Patient"
+    },
+    "image": "images/characters/gyros-hospital-patient.webp",
+    "related": [
+      "gyro-zeppeli",
+      "gregorio-zeppeli"
+    ]
+  },
+  {
+    "id": "sugar-mountains-parents",
+    "name": "Pais de Sugar Mountain",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "Ao passar pela floresta, o pai deixa cair seu machado de ferro na nascente. O episódio apresenta as regras daquele lugar.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pais de Sugar Mountain",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Sugar_Mountain's_Parents"
+    },
+    "image": "images/characters/sugar-mountains-parents.webp",
+    "related": [
+      "sugar-mountain",
+      "great-tree"
+    ]
+  },
+  {
+    "id": "sugar-mountains-victims",
+    "name": "Vítimas da nascente",
+    "chapter": 45,
+    "debutLabel": "Capítulo 45",
+    "summary": "Pessoas que aceitam os presentes da nascente de Sugar Mountain.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Vítimas da nascente",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Sugar_Mountain's_Victims"
+    },
+    "image": "images/characters/sugar-mountains-victims.webp",
+    "related": [
+      "sugar-mountain",
+      "great-tree"
+    ],
+    "spoilers": [
+      "Quem deixa de usar tudo que recebeu fica preso na árvore."
+    ]
+  },
+  {
+    "id": "wisconsin-farmer-and-son",
+    "name": "Fazendeiro de Wisconsin e filho",
+    "chapter": 46,
+    "debutLabel": "Capítulo 46",
+    "summary": "Moradores da região de Milwaukee a quem Johnny e Gyro tentam comprar um terreno.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Fazendeiro de Wisconsin e filho",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Wisconsin_Farmer_and_Son"
+    },
+    "image": "images/characters/wisconsin-farmer-and-son.webp",
+    "related": [
+      "johnny-joestar",
+      "gyro-zeppeli"
+    ]
+  },
+  {
+    "id": "milwaukee-notary",
+    "name": "Tabelião de Milwaukee",
+    "chapter": 46,
+    "debutLabel": "Capítulo 46",
+    "summary": "Profissional que avalia as pedras trazidas por Gyro e negocia com os cavaleiros.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Tabelião de Milwaukee",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Milwaukee_Notary"
+    },
+    "image": "images/characters/milwaukee-notary.webp",
+    "related": [
+      "gyro-zeppeli"
+    ]
+  },
+  {
+    "id": "milwaukee-croupier",
+    "name": "Crupiê de Milwaukee",
+    "chapter": 46,
+    "debutLabel": "Capítulo 46",
+    "summary": "Opera a mesa de roleta em que Gyro aposta durante a passagem pelo cassino.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Crupiê de Milwaukee",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Milwaukee_Croupier"
+    },
+    "image": "images/characters/milwaukee-croupier.webp",
+    "related": [
+      "gyro-zeppeli",
+      "johnny-joestar"
+    ]
+  },
+  {
+    "id": "milwaukee-gangsters",
+    "name": "Gângsteres de Milwaukee",
+    "chapter": 46,
+    "debutLabel": "Capítulo 46",
+    "summary": "Administram o cassino visitado por Johnny e Gyro.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Gângsteres de Milwaukee",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Milwaukee_Gangsters"
+    },
+    "image": "images/characters/milwaukee-gangsters.webp",
+    "related": [
+      "gyro-zeppeli",
+      "eleven-men"
+    ]
+  },
+  {
+    "id": "neapolitan-financier",
+    "name": "Financista napolitano",
+    "chapter": 51,
+    "debutLabel": "Capítulo 51",
+    "summary": "Homem influente, cujo filho se casa com a irmã de Wekapipo.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Financista napolitano",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Neapolitan_Financier"
+    },
+    "related": [
+      "wekapipo-s-sister",
+      "wekapipo-s-brother-in-law"
+    ],
+    "nationality": "Reino de Nápoles"
+  },
+  {
+    "id": "corpse-bearing-wolf",
+    "name": "Lobo do estreito de Mackinac",
+    "chapter": 51,
+    "debutLabel": "Capítulo 51",
+    "summary": "Lobo jovem que segue Johnny e Gyro enquanto eles atravessam o estreito congelado.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Lobo do estreito de Mackinac",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Corpse-Bearing_Wolf"
+    },
+    "image": "images/characters/corpse-bearing-wolf.webp",
+    "related": [
+      "gyro-zeppeli",
+      "johnny-joestar"
+    ],
+    "spoilers": [
+      "Carrega as pernas do Cadáver do Santo."
+    ]
+  },
+  {
+    "id": "hot-pantss-brother",
+    "name": "Irmão de Hot Pants",
+    "chapter": 57,
+    "debutLabel": "Capítulo 57",
+    "summary": "Irmão mais novo de Hot Pants, visto em uma lembrança nas montanhas.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Irmão de Hot Pants",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Hot_Pants's_Brother"
+    },
+    "image": "images/characters/hot-pantss-brother.webp",
+    "related": [
+      "hot-pants"
+    ],
+    "spoilers": [
+      "O encontro com um urso deixa uma lembrança traumática para Hot Pants."
+    ]
+  },
+  {
+    "id": "three-assassins",
+    "name": "Três assassinos da Filadélfia",
+    "chapter": 60,
+    "debutLabel": "Capítulo 60",
+    "summary": "Homens armados que esperam os competidores no meio da multidão na Filadélfia.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Três assassinos da Filadélfia",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Three_Assassins"
+    },
+    "image": "images/characters/three-assassins.webp",
+    "related": [
+      "johnny-joestar",
+      "gyro-zeppeli"
+    ]
+  },
+  {
+    "id": "philadelphia-guards",
+    "name": "Guardas da Filadélfia",
+    "chapter": 60,
+    "debutLabel": "Capítulo 60",
+    "summary": "Fuzileiros destacados para vigiar Independence Hall e suas imediações.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Guardas da Filadélfia",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Philadelphia_Guards"
+    },
+    "image": "images/characters/philadelphia-guards.webp",
+    "related": [
+      "steven-steel",
+      "wekapipo"
+    ]
+  },
+  {
+    "id": "shooting-witnesses",
+    "name": "Testemunhas na Filadélfia",
+    "chapter": 65,
+    "debutLabel": "Capítulo 65",
+    "summary": "Crianças e um pintor que estavam perto de Independence Hall.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Testemunhas na Filadélfia",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Shooting_Witnesses"
+    },
+    "image": "images/characters/shooting-witnesses.webp",
+    "related": [
+      "gyro-zeppeli",
+      "johnny-joestar"
+    ],
+    "spoilers": [
+      "Relatam versões diferentes sobre quem atirou em Johnny."
+    ]
+  },
+  {
+    "id": "coach-driver",
+    "name": "Cocheiro do rio Delaware",
+    "chapter": 72,
+    "debutLabel": "Capítulo 72",
+    "summary": "Condutor que leva Lucy e Steven na direção do rio Delaware.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Cocheiro do rio Delaware",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Coach_Driver"
+    },
+    "image": "images/characters/coach-driver.webp",
+    "related": [
+      "lucy-steel",
+      "steven-steel"
+    ]
+  },
+  {
+    "id": "railroad-worker",
+    "name": "Maquinista",
+    "chapter": 78,
+    "debutLabel": "Capítulo 78",
+    "summary": "Trabalhador ferroviário que cruza o caminho de Valentine nos acontecimentos finais.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Maquinista",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Railroad_Worker"
+    },
+    "image": "images/characters/railroad-worker.webp",
+    "related": [
+      "funny-valentine"
+    ],
+    "spoilers": [
+      "Valentine o prende a um espelho junto a partes de sua contraparte."
+    ]
+  },
+  {
+    "id": "victims-of-love-train",
+    "name": "Vítimas de Love Train",
+    "chapter": 78,
+    "debutLabel": "Capítulo 78",
+    "summary": "Pessoas distantes da corrida aparecem em incidentes ligados aos acontecimentos finais.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Vítimas de Love Train",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Victims_of_Love_Train"
+    },
+    "image": "images/characters/victims-of-love-train.webp",
+    "related": [
+      "funny-valentine"
+    ],
+    "spoilers": [
+      "Recebem os infortúnios que Love Train desvia de Valentine."
+    ]
+  },
+  {
+    "id": "funnys-mother",
+    "name": "Mãe de Funny Valentine",
+    "chapter": 87,
+    "debutLabel": "Capítulo 87",
+    "summary": "Recebe, junto ao filho, um objeto familiar entregue pelo capitão Valentine.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Mãe de Funny Valentine",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Funny's_Mother"
+    },
+    "image": "images/characters/funnys-mother.webp",
+    "related": [
+      "funny-valentine",
+      "captain-valentine"
+    ]
+  },
+  {
+    "id": "funnys-dogs",
+    "name": "Cães de Funny Valentine",
+    "chapter": 87,
+    "debutLabel": "Capítulo 87",
+    "summary": "Uma cadela e quatro filhotes que aparecem nas lembranças da infância de Valentine.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Cães de Funny Valentine",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Funny's_Dogs"
+    },
+    "image": "images/characters/funnys-dogs.webp",
+    "related": [
+      "funny-valentine"
+    ]
+  },
+  {
+    "id": "funnys-father",
+    "name": "Pai biológico de Funny Valentine",
+    "chapter": 87,
+    "debutLabel": "Capítulo 87",
+    "summary": "Pai de Funny que guardava um lenço marcado com a data de nascimento do filho.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Pai biológico de Funny Valentine",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Funny's_Father"
+    },
+    "image": "images/characters/funnys-father.webp",
+    "related": [
+      "funny-valentine",
+      "captain-valentine"
+    ],
+    "spoilers": [
+      "Entrega o lenço a seu amigo, o capitão Valentine, antes de morrer."
+    ]
+  },
+  {
+    "id": "diegos-fans",
+    "name": "Fãs de Diego",
+    "chapter": 93,
+    "debutLabel": "Capítulo 93",
+    "summary": "Grupo de admiradoras que cerca o jóquei nas ruas de Nova York.",
+    "source": {
+      "label": "JoJo’s Bizarre Encyclopedia — Fãs de Diego",
+      "url": "https://jojowiki.com/Unnamed_Characters/Part_7#Diego's_Fans"
+    },
+    "image": "images/characters/diegos-fans.webp",
+    "related": [
+      "parallel-world-diego"
+    ],
+    "spoilers": [
+      "A aproximação do grupo interfere no confronto com Johnny."
+    ]
+  }
+]
