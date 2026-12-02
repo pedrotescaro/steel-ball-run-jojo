@@ -85,7 +85,10 @@ export default function Home() {
     <>
       <section className="archive-hero" aria-labelledby="hero-title">
         <motion.div className="hero-scene" style={reduce ? undefined : { y: parallax }}>
-          <img src={asset('images/hero-race.webp')} alt="" fetchPriority="high" width="1200" height="630" />
+          <picture className="contents">
+            <source media="(min-width: 901px)" srcSet={asset('images/hero-race-hd.webp')} />
+            <img src={asset('images/hero-race.webp')} alt="" fetchPriority="high" width="1200" height="630" />
+          </picture>
         </motion.div>
         <div className="hero-shade" />
         <DustParticles density={20} className="opacity-30" />
